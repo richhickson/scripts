@@ -1,0 +1,30 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.p12
+*.key
+*.cer
+*.mobileprovision
+*.provisionprofile
+credentials*.json
+secrets*
+
+# OS and editor noise
+.DS_Store
+.vscode/
+.idea/
+
+# Dependencies and build output
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.log
+
+# Claude Code local settings
+.claude/settings.local.json
